@@ -18,7 +18,7 @@ export function countTypes(values) {
     const counts = {};
     
     for (const value of values){
-        let type = identifyType(value);
+        const type = identifyType(value);
         counts[type] = (counts[type] ?? 0) + 1;
     }
 
